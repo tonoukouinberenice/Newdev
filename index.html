@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+
+<!--
+  CV de Berenice TONOUKOUIN
+  etudiante en SIL
+  mon premier vrai fichier HTML !!
+  j'espere que ca marche
+
+  MISE A JOUR : j'ai appris a séparer le HTML et le CSS
+  maintenant le CSS est dans un fichier a part : style.css
+  ca s'appelle une "feuille de style externe"
+-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Bérénice - CV</title>
+
+  <!-- j'ai pris cette police sur google fonts elle est jolie -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <!--
+    ICI c'est le lien vers mon fichier CSS externe
+    rel="stylesheet" ca dit au navigateur que c'est un fichier de style
+    href="style.css" ca dit ou est le fichier (dans le meme dossier)
+  -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- ==============================
+       LE BANDEAU DU HAUT
+  ============================== -->
+  <header class="bandeau-haut">
+
+    <p class="label-haut">Curriculum Vitae</p>
+
+    <!-- nom en deux lignes : prenom en italique, nom en normal -->
+    <h1 class="grand-nom">
+      <em>Bérénice</em><br>TONOUKOUIN
+    </h1>
+
+    <p class="titre-metier">Étudiante en Systèmes Informatiques &amp; Logiciel</p>
+
+    <!-- navigation par points -->
+    <nav class="nav-points">
+      <a href="#apropos">À propos</a>
+      <a href="#formation">Formation</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </header>
+
+
+  <!-- ==============================
+       CONTENU PRINCIPAL
+  ============================== -->
+  <div class="contenu">
+
+
+    <!-- ---- À PROPOS ---- -->
+    <div id="apropos" class="partie">
+
+      <h2 class="titre-partie">À propos de moi</h2>
+
+      <p class="texte-apropos">
+        Je suis <strong>Bérénice TONOUKOUIN</strong>, étudiante en première année de
+        <strong>Systèmes Informatiques et Logiciel</strong> à Cotonou, Bénin.
+        Bachelière série D avec mention <strong>Assez-Bien</strong>,
+        j'ai choisi cette filière par vraie curiosité pour comprendre comment
+        les logiciels et les systèmes fonctionnent de l'intérieur.<br><br>
+
+        Je débute ma formation technique et j'apprends les bases de la programmation
+        et de l'algorithmique. J'aime beaucoup la rigueur et l'organisation —
+        des qualités que j'ai développées tout au long de ma scolarité.<br><br>
+
+        En dehors des cours, je m'intéresse à la <strong>bureautique avancée</strong>,
+        à la <strong>conception graphique simple</strong> avec Canva, et je suis
+        quelqu'un de très à l'aise pour <strong>communiquer et travailler en équipe</strong>.
+      </p>
+
+    </div>
+
+
+    <!-- ---- FORMATION ---- -->
+    <div id="formation" class="partie">
+
+      <h2 class="titre-partie">Formation</h2>
+
+      <!-- formation actuelle -->
+      <div class="item-formation">
+        <p class="formation-titre">Licence — Systèmes Informatiques et Logiciel (SIL)</p>
+        <p class="formation-lieu">Institut Supérieur d'Informatique et de Gestion · Cotonou, Bénin</p>
+        <p class="formation-date">2024 — En cours · 1ère année</p>
+      </div>
+
+      <!-- bac -->
+      <div class="item-formation">
+        <p class="formation-titre">Baccalauréat Série D — Sciences</p>
+        <p class="formation-lieu">Lycée Technique · Cotonou, Bénin</p>
+        <p class="formation-date">2024</p>
+        <!-- le badge mention -->
+        <span class="badge-mention">Mention : Assez-Bien</span>
+      </div>
+
+      <!-- formation en ligne -->
+      <div class="item-formation">
+        <p class="formation-titre">Initiation à l'informatique &amp; bureautique</p>
+        <p class="formation-lieu">Autodidacte — YouTube, OpenClassrooms</p>
+        <p class="formation-date">2022 — 2024</p>
+      </div>
+
+    </div>
+
+
+    <!-- ---- COMPETENCES ---- -->
+    <div id="competences" class="partie">
+
+      <h2 class="titre-partie">Ce que je sais faire</h2>
+
+      <!-- j'ai voulu faire deux petits groupes -->
+
+      <!-- groupe 1 : ce que je maitrise -->
+      <!--
+        AVANT j'avais mis style="font-size: 11px; ..." directement ici
+        MAINTENANT j'ai créé une classe .label-groupe dans style.css
+        c'est beaucoup plus propre !
+      -->
+      <p class="label-groupe">Acquis</p>
+      <div class="liste-competences groupe-acquis">
+        <span class="pastille">Suite Office (Word, Excel)</span>
+        <span class="pastille">Canva</span>
+        <span class="pastille">Navigation &amp; Recherche Web</span>
+        <span class="pastille">Organisation &amp; Prise de notes</span>
+        <span class="pastille">Travail en équipe</span>
+        <span class="pastille">Français écrit &amp; oral</span>
+      </div>
+
+      <!-- groupe 2 : ce que j'apprends -->
+      <p class="label-groupe">En apprentissage</p>
+      <div class="liste-competences">
+        <span class="pastille en-cours">Python (bases)</span>
+        <span class="pastille en-cours">Algorithmique</span>
+        <span class="pastille en-cours">HTML / CSS</span>
+        <span class="pastille en-cours">Linux (initiation)</span>
+        <span class="pastille en-cours">Architecture des systèmes</span>
+      </div>
+
+    </div>
+
+
+    <!-- ---- PROJETS ---- -->
+    <div id="projets" class="partie">
+
+      <h2 class="titre-partie">Premiers travaux</h2>
+
+      <!-- petit mot d'intro parce que j'ai pas encore beaucoup de projets -->
+      <!--
+        AVANT : style="font-size: 13px; color: #9a8a7a; ..."
+        MAINTENANT : classe .intro-projets dans style.css
+      -->
+      <p class="intro-projets">
+        Je débute, voici mes premiers exercices et travaux académiques.
+      </p>
+
+      <!-- projet 1 -->
+      <div class="item-projet">
+        <p class="projet-titre">Algorithme de tri — TP de 1ère année</p>
+        <p class="projet-desc">
+          Premier travail pratique en algorithmique : implémentation d'un algorithme
+          de tri à bulles en Python. J'ai appris à comprendre les boucles et les
+          conditions de base.
+        </p>
+        <div class="tags-projet">
+          <span class="tag-tech">Python</span>
+          <span class="tag-tech">Algorithmique</span>
+        </div>
+      </div>
+
+      <!-- projet 2 -->
+      <div class="item-projet">
+        <p class="projet-titre">Cette page web — mon premier HTML</p>
+        <p class="projet-desc">
+          Ce CV est l'un de mes tout premiers fichiers HTML et CSS.
+          J'apprends encore, mais c'est un bon début pour comprendre
+          comment fonctionne une page web.
+        </p>
+        <div class="tags-projet">
+          <span class="tag-tech">HTML</span>
+          <span class="tag-tech">CSS</span>
+        </div>
+      </div>
+
+      <!-- projet 3 -->
+      <div class="item-projet">
+        <p class="projet-titre">Tableau de bord Excel — gestion scolaire</p>
+        <p class="projet-desc">
+          Création d'un petit tableau de suivi de notes avec des formules Excel
+          (SOMME, MOYENNE, mise en forme conditionnelle). Réalisé pour m'organiser
+          en début d'année.
+        </p>
+        <div class="tags-projet">
+          <span class="tag-tech">Excel</span>
+          <span class="tag-tech">Bureautique</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div><!-- fin contenu -->
+
+
+  <!-- ==============================
+       SECTION CONTACT
+  ============================== -->
+  <div id="contact" class="section-contact">
+
+    <h2 class="contact-titre">Me contacter</h2>
+
+    <p class="ligne-contact">
+      <!-- j'ai mis [at] pour cacher l'email aux robots spam -->
+      📧 berenice.tonoukouin [at] email.com
+    </p>
+    <p class="ligne-contact">
+      📍 Cotonou, Bénin
+    </p>
+    <p class="ligne-contact">
+      <!-- je vais mettre mon vrai lien linkedin quand j'aurai un compte -->
+      💼 <a href="#">linkedin.com/in/berenice-tonoukouin</a>
+    </p>
+
+  </div>
+
+
+  <!-- ==============================
+       FOOTER
+  ============================== -->
+  <footer>
+    <p>© 2025 Bérénice TONOUKOUIN &nbsp;·&nbsp; Fait avec HTML &amp; CSS &nbsp;·&nbsp; Cotonou, Bénin</p>
+  </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,337 @@
+/* ================================================
+   style.css — CV de Bérénice TONOUKOUIN
+   c'est mon premier fichier CSS séparé !!
+   avant j'avais tout mis dans le HTML avec <style>
+   maintenant j'ai appris qu'il vaut mieux séparer
+   ================================================ */
+
+
+/* ---- les couleurs que j'ai choisies ---- */
+/* j'ai vu qu'on pouvait mettre des variables mais je sais pas encore bien faire alors j'ai juste mis les couleurs directement */
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #fafaf8;
+  color: #2c2c2c;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---- la bande rose en haut ---- */
+.bandeau-haut {
+  background-color: #f0ebe3;
+  padding: 60px 20px 50px 20px;
+  text-align: center;
+}
+
+/* le petit mot au dessus du nom genre label */
+.label-haut {
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #b8a99a;
+  margin-bottom: 12px;
+}
+
+/* grand nom en haut */
+.grand-nom {
+  font-family: 'Playfair Display', serif;
+  /* j'ai utilise serif pour le nom parce que c'est plus elegant je trouve */
+  font-size: 46px;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+/* le prenom en italique */
+.grand-nom em {
+  font-style: italic;
+  color: #7a6a5a;
+}
+
+/* le titre sous le nom */
+.titre-metier {
+  font-size: 13px;
+  color: #9a8a7a;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 300;
+}
+
+/* ---- les petits ronds de navigation ---- */
+/* j'ai voulu faire quelque chose d'original avec des points */
+.nav-points {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.nav-points a {
+  text-decoration: none;
+  font-size: 12px;
+  color: #9a8a7a;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+/* le petit cercle au dessus de chaque lien */
+.nav-points a::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background-color: #c8b8a8;
+  border-radius: 50%;
+  /* j'ai appris que border-radius 50% ca fait un cercle */
+}
+
+.nav-points a:hover {
+  color: #2c2c2c;
+}
+
+.nav-points a:hover::before {
+  background-color: #7a6a5a;
+}
+
+/* ---- le contenu principal ---- */
+.contenu {
+  max-width: 680px;
+  margin: 0 auto;
+  /* auto a gauche et droite ca centre, j'ai appris ca ! */
+  padding: 70px 20px;
+}
+
+/* ---- chaque grande partie ---- */
+.partie {
+  margin-bottom: 70px;
+}
+
+/* le titre de chaque partie */
+.titre-partie {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 400;
+  font-style: italic;
+  color: #3a3a3a;
+  margin-bottom: 30px;
+  /* j'ai mis une petite ligne decorative en bas avec border */
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e8e0d8;
+}
+
+/* ---- la section a propos ---- */
+.texte-apropos {
+  font-size: 15px;
+  line-height: 2;
+  color: #555;
+  font-weight: 300;
+}
+
+/* mettre en valeur certains mots */
+.texte-apropos strong {
+  color: #2c2c2c;
+  font-weight: 500;
+}
+
+/* ---- les competences ---- */
+/* j'ai essaye de faire des blocs avec juste du flex */
+.liste-competences {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* chaque competence = une petite pastille */
+.pastille {
+  background-color: #f0ebe3;
+  padding: 8px 16px;
+  font-size: 12px;
+  color: #6a5a4a;
+  letter-spacing: 0.5px;
+  /* j'ai pas mis de border-radius parce que je voulais des angles droits */
+}
+
+/* les competences en cours ont un style different */
+.pastille.en-cours {
+  background-color: white;
+  border: 1px solid #d8cfc8;
+  color: #9a8a7a;
+  /* j'aurais voulu mettre un tiret mais je sais pas comment faire proprement */
+}
+
+/* ---- les labels "Acquis" et "En apprentissage" ---- */
+/* j'avais mis ca en style="" directement dans le HTML avant
+   maintenant je fais une vraie classe comme ca c'est mieux */
+.label-groupe {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #b8a99a;
+  margin-bottom: 12px;
+}
+
+/* espace sous le premier groupe de competences */
+.liste-competences.groupe-acquis {
+  margin-bottom: 20px;
+}
+
+/* ---- le texte intro projets ---- */
+/* ca aussi c'etait un style="" avant */
+.intro-projets {
+  font-size: 13px;
+  color: #9a8a7a;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+/* ---- la formation ---- */
+.item-formation {
+  margin-bottom: 30px;
+  padding-left: 20px;
+  /* j'ai mis un trait a gauche avec border-left */
+  border-left: 2px solid #e8e0d8;
+}
+
+.item-formation:last-child {
+  margin-bottom: 0;
+}
+
+.formation-titre {
+  font-size: 15px;
+  font-weight: 500;
+  color: #2c2c2c;
+  margin-bottom: 3px;
+}
+
+.formation-lieu {
+  font-size: 13px;
+  color: #9a8a7a;
+  margin-bottom: 4px;
+}
+
+.formation-date {
+  font-size: 11px;
+  color: #b8afa8;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* le badge mention bac */
+.badge-mention {
+  display: inline-block;
+  background-color: #f0ebe3;
+  font-size: 10px;
+  color: #8a7a6a;
+  padding: 3px 8px;
+  margin-top: 5px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ---- les projets ---- */
+/* j'ai pas encore de vrai projets donc j'ai mis des projets scolaires */
+.item-projet {
+  margin-bottom: 25px;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #ede8e0;
+}
+
+.projet-titre {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2c2c2c;
+  margin-bottom: 6px;
+}
+
+.projet-desc {
+  font-size: 13px;
+  color: #7a7a7a;
+  line-height: 1.7;
+}
+
+/* les petits tags de techno */
+.tags-projet {
+  margin-top: 10px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tag-tech {
+  font-size: 10px;
+  color: #9a8a7a;
+  border: 1px solid #d8cfc8;
+  padding: 2px 8px;
+  letter-spacing: 0.5px;
+}
+
+/* ---- section contact en bas ---- */
+.section-contact {
+  background-color: #f0ebe3;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact-titre {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-style: italic;
+  font-weight: 400;
+  color: #3a3a3a;
+  margin-bottom: 25px;
+}
+
+/* les lignes de contact */
+.ligne-contact {
+  font-size: 13px;
+  color: #7a6a5a;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.ligne-contact a {
+  color: #7a6a5a;
+  text-decoration: none;
+  border-bottom: 1px solid #c8b8a8;
+  /* j'ai vu cette technique pour souligner proprement sur un tuto */
+  padding-bottom: 1px;
+}
+
+.ligne-contact a:hover {
+  color: #2c2c2c;
+  border-bottom-color: #2c2c2c;
+}
+
+/* ---- footer ---- */
+footer {
+  text-align: center;
+  padding: 25px;
+  font-size: 11px;
+  color: #c8c0b8;
+  background-color: #fafaf8;
+}
+
+/* ---- telephone ---- */
+/* quand l'ecran est petit tout devient en colonne */
+@media (max-width: 500px) {
+
+  .grand-nom {
+    font-size: 32px;
+    /* le nom etait trop grand sur telephone */
+  }
+
+  .nav-points {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .contenu {
+    padding: 40px 15px;
+  }
+}
